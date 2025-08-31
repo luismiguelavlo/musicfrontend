@@ -1,0 +1,258 @@
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #181818;
+  color: white;
+  z-index: 100;
+  border-top: 1px solid #282828;
+}
+
+.container {
+  max-width: 100%;
+  padding: 12px 16px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.songInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 25%;
+}
+
+.albumArt {
+  width: 56px;
+  height: 56px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.songDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.songTitle {
+  color: white;
+  font-weight: 600;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.songArtist {
+  color: #9ca3af;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.favoriteButton {
+  color: #9ca3af;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.favoriteButton:hover {
+  color: white;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 50%;
+}
+
+.controlButtons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.controlButton {
+  background: none;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.controlButton:hover {
+  color: white;
+}
+
+.controlButton.shuffle {
+  font-size: 20px;
+}
+
+.controlButton.previous {
+  font-size: 24px;
+}
+
+.controlButton.next {
+  font-size: 24px;
+}
+
+.controlButton.repeat {
+  font-size: 20px;
+}
+
+.playButton {
+  background: white;
+  border: none;
+  color: black;
+  cursor: pointer;
+  font-size: 24px;
+  padding: 8px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.playButton:hover {
+  transform: scale(1.05);
+}
+
+.progressContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 576px;
+}
+
+.progressTime {
+  color: #9ca3af;
+  font-size: 12px;
+  font-weight: 500;
+  min-width: 32px;
+}
+
+.progressBar {
+  flex: 1;
+  height: 4px;
+  background: #374151;
+  border-radius: 9999px;
+  position: relative;
+  cursor: pointer;
+}
+
+.progressFill {
+  height: 100%;
+  background: white;
+  border-radius: 9999px;
+  width: 50%;
+  transition: width 0.1s ease;
+}
+
+.volumeSection {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 25%;
+  justify-content: flex-end;
+}
+
+.volumeButton {
+  color: #9ca3af;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.volumeButton:hover {
+  color: white;
+}
+
+.playlistButton {
+  color: #9ca3af;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.playlistButton:hover {
+  color: white;
+}
+
+.volumeSlider {
+  width: 96px;
+  height: 4px;
+  background: #374151;
+  border-radius: 9999px;
+  outline: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+}
+
+.volumeSlider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+}
+
+.volumeSlider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .songInfo,
+  .controls,
+  .volumeSection {
+    width: 100%;
+  }
+}

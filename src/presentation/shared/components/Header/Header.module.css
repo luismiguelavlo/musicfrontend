@@ -1,0 +1,107 @@
+.header {
+  position: sticky;
+  top: 0;
+  background-color: var(--background-color);
+  background-opacity: 0.8;
+  backdrop-filter: blur(4px);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+}
+
+.navControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navButton {
+  background-color: black;
+  border-radius: 50%;
+  padding: 4px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navButton:hover {
+  background-color: var(--hover-color);
+}
+
+.navIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.hamburgerButton {
+  background-color: black;
+  border-radius: 50%;
+  padding: 8px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  transition: all 0.3s ease;
+  width: 40px;
+  height: 40px;
+}
+
+.hamburgerButton:hover {
+  background-color: var(--hover-color);
+  transform: scale(1.05);
+}
+
+.hamburgerIcon {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.hamburgerIconRotated {
+  transform: rotate(45deg);
+}
+
+.userProfile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.premiumButton {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: white;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.premiumButton:hover {
+  transform: scale(1.05);
+}
+
+.userAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .hamburgerButton {
+    display: none;
+  }
+}

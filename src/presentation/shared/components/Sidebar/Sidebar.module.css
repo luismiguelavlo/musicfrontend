@@ -1,0 +1,127 @@
+.sidebar {
+  width: 256px;
+  background-color: black;
+  padding: 8px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  position: fixed;
+  height: 100vh;
+  z-index: 50;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  color: #d1d5db;
+}
+
+.mobileHamburgerButton {
+  display: none;
+  background-color: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  transition: background-color 0.2s ease;
+  align-self: flex-start;
+}
+
+.mobileHamburgerButton:hover {
+  background-color: #374151;
+}
+
+.mobileHamburgerButton svg {
+  width: 24px;
+  height: 24px;
+}
+
+.sidebarCollapsed {
+  transform: translateX(-100%);
+}
+
+.userProfile {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.userAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxizeqMntbKEyBxSheCfp3q9XfOTcyn1NriebkPLqGnPyvzAPq1S3byrrKaXfDqNl5OntYa9mRCcJIKmDzD4a560suBELy1AjKGwH2r9xRj59QqSVB2I3IRiGnQEtGrUfBStFV_1k2G5eP15asgYEpICgxwztyj5S5h8FKOHlv6wgOR22AOBCEtqPuWv--_dB2EstBLxsLCiUnShyZX6-LnqcUybvNxA1h2-w4uSLOySBE6BXG8OvsMLNTufCM0nBOC1XbtGjvrw");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.userName {
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0;
+}
+
+.userEmail {
+  color: #9ca3af;
+  font-size: 12px;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+  gap: 4px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.navItem:hover {
+  background-color: #374151;
+  color: white;
+}
+
+.navItemActive {
+  background-color: #374151;
+  color: white;
+}
+
+.actionSection {
+  display: flex;
+  flex-direction: column;
+  margin-top: 32px;
+  gap: 4px;
+}
+
+.bottomSection {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .mobileHamburgerButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

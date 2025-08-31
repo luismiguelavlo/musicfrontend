@@ -1,0 +1,81 @@
+.row {
+  color: var(--secondary-text-color);
+  transition: background-color 0.2s ease;
+  border-radius: 4px;
+}
+
+.row:hover {
+  background-color: var(--hover-color);
+}
+
+.row td {
+  padding: 12px 16px;
+}
+
+.number {
+  text-align: center;
+  font-size: 14px;
+}
+
+.titleCell {
+  min-width: 300px;
+}
+
+.songInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.albumArt {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.songDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.songTitle {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.songArtist {
+  color: var(--secondary-text-color);
+  font-size: 12px;
+  margin: 0;
+}
+
+.album {
+  min-width: 200px;
+  font-size: 14px;
+}
+
+.dateAdded {
+  min-width: 120px;
+  font-size: 14px;
+}
+
+.duration {
+  text-align: right;
+  min-width: 80px;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .album,
+  .dateAdded {
+    display: none;
+  }
+  
+  .titleCell {
+    min-width: 200px;
+  }
+}

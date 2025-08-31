@@ -1,0 +1,59 @@
+.volume {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 25%;
+  justify-content: flex-end;
+}
+
+.volumeButton {
+  color: var(--secondary-text-color);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.volumeButton:hover {
+  color: white;
+}
+
+.volumeIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.volumeBar {
+  width: 96px;
+  cursor: pointer;
+}
+
+.volumeTrack {
+  width: 100%;
+  height: 4px;
+  background-color: #4a4a4a;
+  border-radius: 2px;
+  position: relative;
+}
+
+.volumeFill {
+  height: 100%;
+  background-color: white;
+  border-radius: 2px;
+  transition: width 0.1s ease;
+}
+
+@media (max-width: 768px) {
+  .volume {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .volumeBar {
+    width: 80px;
+  }
+}

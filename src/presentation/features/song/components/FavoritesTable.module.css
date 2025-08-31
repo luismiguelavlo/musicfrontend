@@ -1,0 +1,177 @@
+.tableContainer {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.tableHeader {
+  border-bottom: 1px solid #374151;
+}
+
+.tableHeader th {
+  padding: 16px;
+  color: #9ca3af;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.headerNumber {
+  width: 48px;
+}
+
+.headerTitle {
+  min-width: 240px;
+}
+
+.headerAlbum {
+  min-width: 360px;
+}
+
+.headerDate {
+  min-width: 480px;
+}
+
+.headerDuration {
+  width: 80px;
+}
+
+.headerActions {
+  width: 60px;
+}
+
+.clockIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.row {
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.row:hover {
+  background-color: #374151;
+}
+
+.row td {
+  padding: 16px;
+  vertical-align: middle;
+  border-bottom: 1px solid #1f2937;
+}
+
+.number {
+  color: #9ca3af;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.titleCell {
+  min-width: 240px;
+}
+
+.songInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.albumArt {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.songDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.songTitle {
+  color: white;
+  font-weight: 500;
+  font-size: 14px;
+  margin: 0;
+}
+
+.songArtist {
+  color: #9ca3af;
+  font-size: 14px;
+  margin: 0;
+}
+
+.album {
+  color: #9ca3af;
+  font-size: 14px;
+  min-width: 360px;
+}
+
+.dateAdded {
+  color: #9ca3af;
+  font-size: 14px;
+  min-width: 480px;
+}
+
+.duration {
+  color: #9ca3af;
+  font-size: 14px;
+  width: 80px;
+}
+
+.actions {
+  width: 60px;
+  text-align: center;
+}
+
+.removeButton {
+  background: none;
+  border: none;
+  color: #9ca3af;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  opacity: 0;
+}
+
+.row:hover .removeButton {
+  opacity: 1;
+}
+
+.removeButton:hover {
+  color: #ef4444;
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.removeIcon {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 768px) {
+  .headerAlbum,
+  .headerDate {
+    display: none;
+  }
+  
+  .album,
+  .dateAdded {
+    display: none;
+  }
+  
+  .headerTitle {
+    min-width: 200px;
+  }
+  
+  .titleCell {
+    min-width: 200px;
+  }
+}

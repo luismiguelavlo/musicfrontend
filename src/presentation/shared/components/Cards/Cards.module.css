@@ -1,0 +1,132 @@
+.playlistCard {
+  display: flex;
+  align-items: center;
+  background-color: var(--card-color);
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+}
+
+.playlistCard:hover {
+  background-color: var(--hover-color);
+}
+
+.playlistCardVertical {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: var(--card-color);
+  padding: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+}
+
+.playlistCardVertical:hover {
+  background-color: var(--hover-color);
+}
+
+.playlistImage {
+  width: 80px;
+  height: 80px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
+}
+
+.playlistImageVertical {
+  width: 100%;
+  aspect-ratio: 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 6px;
+  position: relative;
+}
+
+.playlistTitle {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 16px;
+}
+
+.playlistTitleVertical {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.playlistSubtitle {
+  color: var(--secondary-text-color);
+  font-size: 14px;
+}
+
+.playButton {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  padding: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: 16px;
+  z-index: 10;
+}
+
+.playButtonAbsolute {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+}
+
+.playButtonIcon {
+  width: 24px;
+  height: 24px;
+}
+
+/* Hover para cards horizontales */
+.playlistCard:hover .playButton {
+  opacity: 1;
+}
+
+/* Hover para cards verticales */
+.playlistCardVertical:hover .playButton {
+  opacity: 1;
+}
+
+.genreCard {
+  position: relative;
+  height: 192px;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.genreImage {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.genreName {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}

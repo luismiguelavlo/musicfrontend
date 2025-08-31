@@ -1,0 +1,61 @@
+.tableContainer {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.tableHeader {
+  border-bottom: 1px solid #374151;
+  color: var(--secondary-text-color);
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.tableHeader th {
+  padding: 12px 16px;
+  font-weight: 500;
+}
+
+.headerNumber {
+  width: 64px;
+  text-align: center;
+}
+
+.headerTitle {
+  min-width: 300px;
+}
+
+.headerAlbum {
+  min-width: 200px;
+}
+
+.headerDate {
+  min-width: 120px;
+}
+
+.headerDuration {
+  text-align: right;
+  min-width: 80px;
+}
+
+.clockIcon {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 768px) {
+  .headerAlbum,
+  .headerDate {
+    display: none;
+  }
+  
+  .headerTitle {
+    min-width: 200px;
+  }
+}

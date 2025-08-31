@@ -1,0 +1,87 @@
+.container {
+  position: relative;
+  width: 100%;
+}
+
+.searchContainer {
+  position: relative;
+  width: 100%;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.searchInput {
+  width: 100%;
+  min-width: 0;
+  flex: 1;
+  resize: none;
+  overflow: hidden;
+  border-radius: 6px;
+  color: white;
+  outline: none;
+  border: 2px solid #374151;
+  background-color: #1f2937;
+  height: 56px;
+  padding: 0 48px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+  transition: all 0.2s ease;
+}
+
+.searchInput::placeholder {
+  color: #6b7280;
+}
+
+.searchInput:focus {
+  border-color: #0d87f2;
+  box-shadow: 0 0 0 2px rgba(13, 135, 242, 0.2);
+}
+
+.resultsContainer {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: #1f2937;
+  border: 2px solid #374151;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 1000;
+  margin-top: -2px;
+}
+
+.resultsList {
+  padding: 8px 0;
+}
+
+.loading {
+  padding: 16px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.noResults {
+  padding: 16px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.selectedCount {
+  margin-top: 8px;
+  color: #9ca3af;
+  font-size: 14px;
+  padding: 0 4px;
+}
